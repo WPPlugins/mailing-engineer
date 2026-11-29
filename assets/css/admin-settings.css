@@ -1,0 +1,183 @@
+/* Mailing Engineer — WordPress Admin Settings Styles (Warm Stone Editorial) */
+.me-wc-wrap {
+	max-width: 860px;
+	margin: 20px 20px 20px 0;
+	color: #161514;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+.me-wc-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	background: #ffffff;
+	border: 1px solid #e6e1da;
+	border-radius: 12px;
+	padding: 20px 24px;
+	margin-bottom: 16px;
+	box-shadow: 0 1px 2px rgba(22, 21, 20, 0.04), 0 4px 12px rgba(22, 21, 20, 0.03);
+}
+
+.me-wc-brand {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.me-wc-brand-mark {
+	width: 40px;
+	height: 40px;
+	border-radius: 10px;
+	flex-shrink: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.me-wc-title {
+	margin: 0;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.25;
+	color: #161514;
+}
+
+.me-wc-subtitle {
+	margin: 4px 0 0;
+	font-size: 13px;
+	color: #65605b;
+}
+
+.me-wc-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 5px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.me-wc-badge--connected {
+	background: #ecfdf3;
+	color: #15803d;
+	border: 1px solid #bbf7d0;
+}
+
+.me-wc-badge--disconnected {
+	background: #faf8f5;
+	color: #65605b;
+	border: 1px solid #e6e1da;
+}
+
+.me-wc-badge-dot {
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: currentColor;
+}
+
+.me-wc-card {
+	background: #ffffff;
+	border: 1px solid #e6e1da;
+	border-radius: 12px;
+	padding: 20px 24px;
+	margin-bottom: 16px;
+	box-shadow: 0 1px 2px rgba(22, 21, 20, 0.04);
+}
+
+.me-wc-card--warm {
+	background: #faf8f5;
+}
+
+.me-wc-card h2 {
+	margin: 0 0 8px;
+	font-size: 15px;
+	font-weight: 600;
+	color: #161514;
+}
+
+.me-wc-card p {
+	margin: 0 0 14px;
+	font-size: 13px;
+	line-height: 1.55;
+	color: #65605b;
+}
+
+.me-wc-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+}
+
+.me-wc-btn-primary {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	background: #e11d48;
+	color: #ffffff !important;
+	border: 1px solid #be123c;
+	border-radius: 8px;
+	padding: 9px 16px;
+	font-size: 13px;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color 0.15s ease;
+}
+
+.me-wc-btn-primary:hover,
+.me-wc-btn-primary:focus {
+	background: #be123c;
+	color: #ffffff !important;
+}
+
+.me-wc-endpoints {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.me-wc-endpoint-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 10px 12px;
+	background: #faf8f5;
+	border: 1px solid #e6e1da;
+	border-radius: 8px;
+	font-size: 12px;
+}
+
+.me-wc-endpoint-row code {
+	background: #ffffff;
+	border: 1px solid #e6e1da;
+	border-radius: 4px;
+	padding: 2px 6px;
+	color: #161514;
+}
+
+.me-wc-footer {
+	font-size: 12px;
+	color: #65605b;
+	margin-top: 12px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+}
+
+.me-wc-footer a {
+	color: #b85d19;
+	text-decoration: none;
+}
+
+.me-wc-footer a:hover {
+	text-decoration: underline;
+}
